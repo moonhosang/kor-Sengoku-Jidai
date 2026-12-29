@@ -8,7 +8,7 @@ Sengoku Jidai: Shadow of the Shogun (Steam) 비공식 한국어 패치입니다.
 1. 게임을 종료합니다.
 2. Steam 라이브러리에서 게임 우클릭 > 관리 > "로컬 파일 탐색"으로 게임 폴더를 열고, 그곳에 압축을 풉니다.
 
-   ![Steam 라이브러리에서 게임 우클릭 > 관리 > 로컬 파일 탐색](images/steam_folder.png)
+   ![Steam 라이브러리에서 게임 우클릭 > 관리 > 로컬 파일 탐색](images/steam_sengoku_jidai.png)
 
 3. `SengokuJidai_Korean_Patch.exe`를 실행하고 "한국어 패치 설치"를 누릅니다.
 
