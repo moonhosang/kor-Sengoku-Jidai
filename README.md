@@ -66,3 +66,6 @@ Sengoku Jidai: Shadow of the Shogun (Steam) 비공식 한국어 패치입니다.
 
 ## 글꼴과 권리
 글꼴은 Noto Sans KR과 Noto Serif KR의 일부 글자입니다([SIL Open Font License 1.1](NOTO_LICENSE.txt)). 게임 원본 파일은 들어 있지 않으며 정품 게임이 필요합니다. Sengoku Jidai, Slitherine, Byzantine Games는 각 소유자의 상표이며 이 패치와 관련이 없습니다.
+
+## 다른 한국어 패치
+[moonhosang의 한국어 패치 전체 보기](https://github.com/moonhosang?tab=repositories&q=kor-)
