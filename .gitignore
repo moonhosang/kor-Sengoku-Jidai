@@ -1,0 +1,10 @@
+# 게임 원본 파일과 영어 원문은 올리지 않습니다
+/backup/
+/build/
+/dist/
+/fonts/
+/work/*
+!/work/ko_*.json
+!/work/fix.json
+!/work/payload.bin
+__pycache__/
